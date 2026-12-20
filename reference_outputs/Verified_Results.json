@@ -1,0 +1,245 @@
+{
+  "raw": 362,
+  "clean": 360,
+  "summary": {
+    "sales": 2304220.0,
+    "cost": 1454900.0,
+    "profit": 849320.0,
+    "orders": 360,
+    "quantity": 952,
+    "margin": 0.36859327668365,
+    "avg_order": 6400.611111111111
+  },
+  "first": {
+    "OrderID": "ORD-0001",
+    "OrderDate": "2026-01-12",
+    "City": "Islamabad",
+    "Category": "Accessories",
+    "Product": "Cable Organizer",
+    "Channel": "In Store",
+    "Quantity": 1,
+    "UnitPrice": 600,
+    "UnitCost": 270,
+    "Discount": 0.15,
+    "SalesAmount": 510.0,
+    "CostAmount": 270,
+    "ProfitAmount": 240.0,
+    "Month": "Jan 2026",
+    "MonthSort": 202601
+  },
+  "categories": [
+    {
+      "Category": "Electronics",
+      "Sales": 973710.0,
+      "Profit": 315110.0,
+      "Orders": 86,
+      "Units": 228
+    },
+    {
+      "Category": "Fashion",
+      "Sales": 725285.0,
+      "Profit": 275635.0,
+      "Orders": 98,
+      "Units": 264
+    },
+    {
+      "Category": "Home and Living",
+      "Sales": 340590.0,
+      "Profit": 137800.0,
+      "Orders": 80,
+      "Units": 210
+    },
+    {
+      "Category": "Accessories",
+      "Sales": 264635.0,
+      "Profit": 120775.0,
+      "Orders": 96,
+      "Units": 250
+    }
+  ],
+  "cities": [
+    {
+      "City": "Lahore",
+      "Sales": 787930.0,
+      "Profit": 292150.0,
+      "Orders": 121,
+      "Units": 332
+    },
+    {
+      "City": "Karachi",
+      "Sales": 550477.5,
+      "Profit": 202377.5,
+      "Orders": 93,
+      "Units": 238
+    },
+    {
+      "City": "Islamabad",
+      "Sales": 418382.5,
+      "Profit": 157062.5,
+      "Orders": 67,
+      "Units": 163
+    },
+    {
+      "City": "Rawalpindi",
+      "Sales": 282295.0,
+      "Profit": 105245.0,
+      "Orders": 40,
+      "Units": 116
+    },
+    {
+      "City": "Faisalabad",
+      "Sales": 265135.0,
+      "Profit": 92485.0,
+      "Orders": 39,
+      "Units": 103
+    }
+  ],
+  "months": [
+    {
+      "Month": "Jan 2026",
+      "Sales": 168895.0,
+      "Profit": 62965.0,
+      "Orders": 30,
+      "Units": 73
+    },
+    {
+      "Month": "Feb 2026",
+      "Sales": 139805.0,
+      "Profit": 52425.0,
+      "Orders": 30,
+      "Units": 74
+    },
+    {
+      "Month": "Mar 2026",
+      "Sales": 170945.0,
+      "Profit": 62785.0,
+      "Orders": 30,
+      "Units": 73
+    },
+    {
+      "Month": "Apr 2026",
+      "Sales": 171925.0,
+      "Profit": 61815.0,
+      "Orders": 30,
+      "Units": 74
+    },
+    {
+      "Month": "May 2026",
+      "Sales": 185657.5,
+      "Profit": 70477.5,
+      "Orders": 30,
+      "Units": 67
+    },
+    {
+      "Month": "Jun 2026",
+      "Sales": 194205.0,
+      "Profit": 71535.0,
+      "Orders": 30,
+      "Units": 81
+    },
+    {
+      "Month": "Jul 2026",
+      "Sales": 175080.0,
+      "Profit": 61910.0,
+      "Orders": 30,
+      "Units": 69
+    },
+    {
+      "Month": "Aug 2026",
+      "Sales": 287170.0,
+      "Profit": 103310.0,
+      "Orders": 30,
+      "Units": 80
+    },
+    {
+      "Month": "Sep 2026",
+      "Sales": 162227.5,
+      "Profit": 62097.5,
+      "Orders": 30,
+      "Units": 72
+    },
+    {
+      "Month": "Oct 2026",
+      "Sales": 178415.0,
+      "Profit": 67555.0,
+      "Orders": 30,
+      "Units": 78
+    },
+    {
+      "Month": "Nov 2026",
+      "Sales": 266792.5,
+      "Profit": 96602.5,
+      "Orders": 30,
+      "Units": 108
+    },
+    {
+      "Month": "Dec 2026",
+      "Sales": 203102.5,
+      "Profit": 75842.5,
+      "Orders": 30,
+      "Units": 103
+    }
+  ],
+  "channels": [
+    {
+      "Channel": "Online",
+      "Sales": 1366060.0,
+      "Profit": 501720.0,
+      "Orders": 211,
+      "Units": 558
+    },
+    {
+      "Channel": "In Store",
+      "Sales": 938160.0,
+      "Profit": 347600.0,
+      "Orders": 149,
+      "Units": 394
+    }
+  ],
+  "top_products": [
+    {
+      "Product": "Bluetooth Speaker",
+      "Sales": 434160.0,
+      "Profit": 141760.0,
+      "Orders": 31,
+      "Units": 86
+    },
+    {
+      "Product": "Sneakers",
+      "Sales": 366030.0,
+      "Profit": 129430.0,
+      "Orders": 32,
+      "Units": 91
+    },
+    {
+      "Product": "Wireless Earbuds",
+      "Sales": 276750.0,
+      "Profit": 85350.0,
+      "Orders": 25,
+      "Units": 66
+    },
+    {
+      "Product": "Power Bank",
+      "Sales": 262800.0,
+      "Profit": 88000.0,
+      "Orders": 30,
+      "Units": 76
+    },
+    {
+      "Product": "Backpack",
+      "Sales": 238280.0,
+      "Profit": 97480.0,
+      "Orders": 33,
+      "Units": 88
+    }
+  ],
+  "lahore": {
+    "sales": 787930.0,
+    "cost": 495780.0,
+    "profit": 292150.0,
+    "orders": 121,
+    "quantity": 332,
+    "margin": 0.3707816684223218,
+    "avg_order": 6511.818181818182
+  }
+}

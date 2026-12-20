@@ -1,0 +1,24 @@
+POWER BI LAB ASSIGNMENT — RETAIL SALES ANALYSIS
+Student: fayha Imran
+
+START HERE
+1. Extract all files from this ZIP to a normal Windows folder.
+2. Open PowerBI_Retail_Sales_Lab_Report.docx and fill in your personal/course details.
+3. Open Microsoft Power BI Desktop on Windows (not VS Code or WSL).
+4. Select Home > Get data > Text/CSV, choose Retail_Sales_2026.csv, and select Transform Data.
+5. Rename the query Sales. Follow the report's manual cleaning steps OR use the Power Query M code in PowerBI_DAX_and_M_Code.txt. If using M, update File.Contents to the CSV's actual location.
+6. Close & Apply. Create the five calculated columns and seven measures individually using the code file. Follow the report for sorting, formatting, charts and slicers.
+7. Create the Sales Overview and Sales Details report pages. Compare the outputs with the reference preview and charts.
+8. Save your report as Retail_Sales_Analysis.pbix. Capture your own screenshots in Power BI Desktop if required for submission.
+
+EXPECTED UNFILTERED RESULTS
+Raw records: 362; valid distinct orders after cleaning: 360
+Net sales: PKR 2,304,220
+Merchandise cost: PKR 1,454,900
+Gross profit: PKR 849,320
+Profit margin: 36.86%
+Total units: 952
+Average order value: PKR 6,400.61
+
+PACKAGE NOTES
+The CSV is a synthetic practice dataset. The preview images and JSON are reference outputs calculated from the dataset, not screenshots captured in Power BI Desktop. A native PBIX file is not included; create it using the instructions above. No Python, VS Code, Spark or WSL is needed.

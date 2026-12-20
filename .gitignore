@@ -1,0 +1,9 @@
+# Power BI
+*.pbix
+*.pbit
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
